@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cereal</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+  <div class="container">
+    <header class="topbar glass">
+      <div class="brand">
+        <div class="logo">🥣</div>
+        <div>
+          <h1 class="title">Cereal</h1>
+          <p class="sub">A clean, fast game hub.</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <input id="searchInput" type="search" placeholder="Search games…" autocomplete="off" />
+        <button id="themeToggle" class="secondary" type="button" aria-label="Toggle theme">🌙</button>
+        <button id="settingsBtn" class="secondary" type="button" aria-label="Settings">⚙️</button>
+        <button id="refreshBtn" class="secondary" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <!-- HERO / FEATURED -->
+    <section id="hero" class="heroBanner glass">
+      <div class="heroBg" id="heroBg"></div>
+      <div class="heroContent">
+        <span id="heroPill" class="pill">Featured</span>
+        <h2 id="heroTitle" class="heroTitle">Loading…</h2>
+        <p id="heroDesc" class="heroDesc">Loading…</p>
+
+        <div class="heroActions">
+          <a id="heroPlayLink"><button type="button">Play Now</button></a>
+          <a id="heroOpenLink"><button class="secondary" type="button">Details</button></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAVORITES -->
+    <section class="panel glass">
+      <div class="sectionHead">
+        <h2>Favorites</h2>
+        <div class="rightTools">
+          <button id="clearRecentBtn" class="secondary" type="button">Clear Recent</button>
+        </div>
+      </div>
+      <div id="favoritesGrid" class="gameGrid"></div>
+
+      <div class="sectionHead" style="margin-top:18px;">
+        <h2>Recently Played</h2>
+      </div>
+      <div id="recentGrid" class="gameGrid"></div>
+    </section>
+
+    <!-- CONTINUE PLAYING -->
+<section class="panel glass" id="continueSection" style="margin-top:18px;">
+  <div class="sectionHead">
+    <h2>Continue Playing</h2>
+  </div>
+
+  <div id="continueCard" class="continueCard hidden">
+    <div class="continueThumb" id="continueThumb"></div>
+
+    <div class="continueInfo">
+      <h3 id="continueTitle" class="continueTitle">Game</h3>
+      <p id="continueMeta" class="continueMeta">Last played: —</p>
+      <div class="badgeRow" id="continueBadges"></div>
+    </div>
+
+    <div class="continueActions">
+      <a id="continueLink"><button type="button">Resume</button></a>
+    </div>
+  </div>
+
+  <div id="continueEmpty" class="emptyState">
+    Play a game to start your “Continue Playing” row.
+  </div>
+</section>
+
+    <!-- LIBRARY -->
+    <section class="panel glass" style="margin-top:18px;">
+      <div class="sectionHead">
+        <h2>Library</h2>
+        <div id="categoryBar" class="tabs"></div>
+      </div>
+      <div id="gameGrid" class="gameGrid"></div>
+
+      <small class="help">
+        Games load from <code>games.json</code>. Add folders under <code>/games/</code> and list them in <code>games.json</code>.
+      </small>
+    </section>
+
+  </div>
+
+  <!-- Modal (keep your existing modal structure) -->
+  <div id="modalBackdrop" class="modalBackdrop hidden" aria-hidden="true">
+    <div id="modal" class="modal glassStrong" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="modalClose" class="modalClose" type="button" aria-label="Close">✕</button>
+
+      <div class="modalTop">
+        <img id="modalIcon" class="modalIcon" alt="Game icon" />
+        <div class="modalText">
+          <h3 id="modalTitle" class="modalTitle">Game</h3>
+          <div class="modalMeta">
+            <span id="modalCategory" class="modalPill">Category</span>
+          </div>
+          <p id="modalDesc" class="modalDesc">Description</p>
+        </div>
+      </div>
+
+      <div class="modalActions">
+        <a id="modalPlayLink"><button type="button">Play</button></a>
+        <a id="modalIframeLink"><button class="secondary" type="button">Iframe</button></a>
+      </div>
+
+      <small class="help" style="margin-top:10px;">
+        Tip: If a game blocks embedding, use the Iframe link.
+      </small>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+  <!-- Settings Modal -->
+<div id="settingsBackdrop" class="modalBackdrop hidden" aria-hidden="true">
+  <div id="settingsModal" class="modal glassStrong" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <button id="settingsClose" class="modalClose" type="button" aria-label="Close">✕</button>
+
+    <h3 id="settingsTitle" class="modalTitle">Settings</h3>
+    <p class="modalDesc" style="margin-top:8px;">Customize Cereal for your device.</p>
+
+    <div class="settingsGrid">
+      <div class="settingRow">
+        <div>
+          <div class="settingLabel">Theme</div>
+          <div class="settingHint">Switch between Dark and Light.</div>
+        </div>
+        <select id="settingTheme" class="settingSelect">
+          <option value="dark">Dark</option>
+          <option value="light">Light</option>
+        </select>
+      </div>
+
+      <div class="settingRow">
+        <div>
+          <div class="settingLabel">Reduce motion</div>
+          <div class="settingHint">Disables animations like tilt/shine/fade.</div>
+        </div>
+        <label class="switch">
+          <input id="settingReduceMotion" type="checkbox">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="settingRow">
+        <div>
+          <div class="settingLabel">Background effects</div>
+          <div class="settingHint">If you add particles later, this toggles them.</div>
+        </div>
+        <label class="switch">
+          <input id="settingBgFx" type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="settingRow">
+        <div>
+          <div class="settingLabel">Clear data</div>
+          <div class="settingHint">Favorites, Recently Played, and HOT play history.</div>
+        </div>
+        <div class="settingButtons">
+          <button id="clearFavBtn" class="secondary" type="button">Clear Favorites</button>
+          <button id="clearRecentBtn2" class="secondary" type="button">Clear Recent</button>
+          <button id="clearPlaysBtn" class="secondary" type="button">Clear HOT data</button>
+        </div>
+      </div>
+
+      <div class="settingRow">
+        <div>
+          <div class="settingLabel">Backup</div>
+          <div class="settingHint">Export or import your local settings/data.</div>
+        </div>
+        <div class="settingButtons">
+          <button id="exportBtn" class="secondary" type="button">Export</button>
+          <button id="importBtn" class="secondary" type="button">Import</button>
+          <input id="importFile" type="file" accept="application/json" style="display:none;">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Snake Game</title>
+<style>
+body {
+  margin:0;
+  background:#111;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+canvas {
+  background:#000;
+}
+</style>
+</head>
+<body>
+
+<canvas id="game" width="400" height="400"></canvas>
+
+<script>
+const canvas = document.getElementById("game");
+const ctx = canvas.getContext("2d");
+
+let snake = [{x:200,y:200}];
+let dx = 20;
+let dy = 0;
+let food = {x:100,y:100};
+
+function draw() {
+  ctx.fillStyle="#000";
+  ctx.fillRect(0,0,400,400);
+
+  ctx.fillStyle="lime";
+  snake.forEach(s=>{
+    ctx.fillRect(s.x,s.y,20,20);
+  });
+
+  ctx.fillStyle="red";
+  ctx.fillRect(food.x,food.y,20,20);
+}
+
+function update() {
+  const head = {x:snake[0].x+dx,y:snake[0].y+dy};
+
+  if(head.x===food.x && head.y===food.y){
+    food={
+      x:Math.floor(Math.random()*20)*20,
+      y:Math.floor(Math.random()*20)*20
+    };
+  } else {
+    snake.pop();
+  }
+
+  snake.unshift(head);
+}
+
+function loop(){
+  update();
+  draw();
+}
+
+setInterval(loop,100);
+
+document.addEventListener("keydown", e=>{
+  if(e.key==="ArrowUp"){dx=0;dy=-20;}
+  if(e.key==="ArrowDown"){dx=0;dy=20;}
+  if(e.key==="ArrowLeft"){dx=-20;dy=0;}
+  if(e.key==="ArrowRight"){dx=20;dy=0;}
+});
+</script>
+
+</body>
+</html>

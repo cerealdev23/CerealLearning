@@ -1,0 +1,823 @@
+<html lang="en"><head><script src="https://s0.2mdn.net/instream/video/client.js" async="" type="text/javascript"></script><script async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" id="analytics" async="" src="https://cdn.jsdelivr.net/gh/st39/sdk@main/ga.js"></script><script type="text/javascript" async="" src="https://imasdk.googleapis.com/js/sdkloader/ima3.js"></script><script id="gamemonetize-sdk" src="https://cdn.jsdelivr.net/gh/st39/sdk@main/sdkjs.js"></script><script src="//www.google.com/jsapi"></script><script>window.parent.maeExportApis_();</script>
+
+	
+	<meta charset="utf-8">
+	<meta id="viewport" name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<meta property="og:image" content="https://cdn.jsdelivr.net/gh/brodeliver/fb@1/splash.jpg">
+
+	<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/brodeliver/fb@8/FootballBros.js?th=309"></script>
+	
+	<script>
+		window.addEventListener ("touchmove", function (event) { event.preventDefault (); }, { capture: false, passive: false });
+		if (typeof window.devicePixelRatio != 'undefined' && window.devicePixelRatio > 2) {
+			var meta = document.getElementById ("viewport");
+			meta.setAttribute ('content', 'width=device-width, initial-scale=' + (2 / window.devicePixelRatio) + ', user-scalable=no');
+		}
+		window.addEventListener('keydown', function(e) {
+				if( (e.keyCode == 32|| e.keyCode == 38 || e.keyCode == 40 || e.keyCode == 9) && e.target == document.body) {
+				e.preventDefault();
+			}
+		});		
+		var aCo = "";
+	</script>
+	
+	<style>
+		html,body { margin: 0; padding: 0; height: 100%; background: #000000; color: orange; height: 100%; width: 100%; height: 100vh; width: 100vw; margin:0; padding:0;}
+		.body::-webkit-scrollbar {  
+ 			width: 0px;
+		}
+		#openfl-content { background: #000000; width: 100%; height: 100%; }
+		#spinner {
+			-webkit-transform-origin: 50% 50%; 
+			-moz-transform-origin: 50% 50%; 
+			-o-transform-origin: 50% 50%; 
+			transform-origin: 50% 50%;
+			 width: 82px; 
+			 height: 81px;
+			-webkit-animation: spin1 2s infinite linear;
+			-moz-animation: spin1 2s infinite linear;
+			-o-animation: spin1 2s infinite linear;
+			-ms-animation: spin1 2s infinite linear;
+			animation: spin1 2s infinite linear;
+		}
+
+		#more {
+			display: flex;
+			justify-content: space-between;
+			background-color: #1a1a1a;
+			padding: 40px;
+			border-top: 0px solid #444;
+			color: #fff;
+			font-family: 'Arial', sans-serif;
+		}
+
+		h3 {
+			font-size: 24px;
+			color: #ffa500;  
+			margin-bottom: 15px;
+		}
+
+		p, b {
+			line-height: 1.6;
+			font-size: 16px;
+		}
+
+		p {
+			margin-bottom: 10px;
+		}
+
+		b {
+			color: #ffd700;  
+		}
+
+		a:link {
+		color: #ffd700;
+		}
+
+		a:visited {
+		color: #ffd700;
+		}
+
+		a:hover {
+		color: #ffd700;
+		}
+
+		a:active {
+		color: #ffd700;
+		}
+
+		.notch-top-left {
+			width: 20px;
+			height: 20px;
+			background-color: var(--background-color, #1a1a1a);
+			position: absolute;
+			top: -10px;
+			left: -10px;
+			clip-path: polygon(100% 0, 0 100%, 100% 100%);
+		}
+
+		 
+		footer {
+			background-color: #000;
+			padding: 20px 0;
+			text-align: center;
+			color: #ccc;
+			font-size: 14px;
+			border-top: 2px solid #444;
+			margin-top: 40px;
+			font-family: 'Arial', sans-serif;
+			border: 0;
+		}
+
+		.feedback-form {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		width: 50vw;
+		height: 50vh;
+		background-color: #2A6DB0;
+		padding: 20px;
+		border: 4px solid #FF0000;
+		box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+		text-align: center;
+		color: #FFFFFF;
+		}
+		.feedback-form h3 {
+		font-size: 24px;
+		margin-bottom: 20px;
+		color: #FFFFFF;
+		text-shadow: 2px 2px #000000;
+		}
+		.feedback-form textarea {
+		width: calc(100% - 20px);
+		height: 50%;
+		margin-bottom: 10px;
+		padding: 10px;
+		font-size: 16px;
+		font-family: 'Courier New', Courier, monospace;
+		border: 3px solid #000000;
+		background-color: #000000;  
+		color: #FFFFFF;  
+		resize: none;
+		box-sizing: border-box;
+		}
+		.feedback-form button {
+		width: 100%;
+		padding: 12px;
+		background-color: #FFD700;  
+		color: #000000;
+		border: 3px solid #FF0000;
+		border-radius: 0;
+		font-size: 18px;
+		cursor: pointer;
+		font-family: 'Courier New', Courier, monospace;
+		text-shadow: 1px 1px #000000;
+		}
+		.feedback-form button:hover {
+		background-color: #FFB800;  
+		color: #FFFFFF;
+		}
+  	</style>
+
+		<script>
+			document.addEventListener("aip_interstitialadavailable", function(e) {
+				console.log("An interstitial ad is available");
+			});
+		</script>
+		<script>
+			console.log("Initting AIP")
+			window.aiptag = window.aiptag || {cmd: []};
+			aiptag.cmd.display = aiptag.cmd.display || [];
+			aiptag.cmd.player = aiptag.cmd.player || [];
+
+			
+			aiptag.consented = false; 
+			aiptag.cmp = {
+				show: true,
+				position: "centered",
+				button: false,
+				buttonText: "Privacy settings",
+				buttonPosition: "bottom-left"
+			}
+		</script>
+				<script async="" src="//api.adinplay.com/libs/aiptag/pub/SSK/footballbros.io/tag.min.js"></script>
+			
+
+	<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+	<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+	<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+	<script>
+  		const firebaseConfig = {
+    		apiKey: "AIzaSyAFCwYdbkLozIgtH5zuGydcjk_LNhYnve0",
+    		authDomain: "football-bros-8f1b3.firebaseapp.com",
+    		projectId: "football-bros-8f1b3",
+    		storageBucket: "football-bros-8f1b3.appspot.com",
+    		messagingSenderId: "807434051106",
+    		appId: "1:807434051106:web:7e2fd59782e7c13165f47b"
+  		};		
+		firebase.initializeApp(firebaseConfig);
+		const auth = firebase.auth();
+		const db = firebase.firestore();
+		var userData = "";
+
+		function triggerSignIn()
+		{
+			var provider = new firebase.auth.GoogleAuthProvider();
+			auth.signInWithPopup(provider);
+		}
+
+		function saveGameData(gameData) {
+			console.log('saving gamedata:' + gameData);
+			var userId = auth.currentUser.uid;
+			userData = gameData;
+			db.collection('users').doc(userId).set({
+				gameData: gameData
+			}).then(function() {
+				console.log('Game data saved');
+			}).catch(function(error) {
+				console.error('Error saving game data:', error);
+			});
+		}
+
+		function loadGameData() { return userData; }
+		
+		function loadGameDataAsync() {
+			var userId = auth.currentUser.uid;
+			db.collection('users').doc(userId).get().then(function(doc) {
+				if (doc.exists) {
+					userData = doc.data().gameData;
+					
+					console.log('Game data:', doc.data().gameData);
+					if (typeof Main != "undefined")
+					{
+						Main.LoadDataComplete();
+					}
+				} else {
+				console.log('No such document!');
+				}
+			}).catch(function(error) {
+				console.error('Error loading game data:', error);
+			});
+		}
+
+   		auth.onAuthStateChanged(function(user) {
+      		if (user) {
+				loadGameDataAsync();
+				SendEvent('event', 'sign_in');
+				console.log('user signed in');
+			} else {
+				console.log('No user signed in');
+				SendEvent('event', 'sign_out');
+			}
+    	});
+
+		function signOut()
+		{
+			auth.signOut().then(() => {
+				Main.SignOutComplete();
+				console.log('signed out');
+			});		
+		}
+
+		function isUserLoggedIn() {
+			return auth.currentUser !== null;
+		}		
+	</script>
+
+<style type="text/css">#button {
+  display:none;
+}
+.imgb_vis {
+  animation: imgb-animation 7s linear;
+}
+@keyframes imgb-animation {
+  10% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(100px);
+  }
+  90% {
+    transform: translateX(100px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}</style><style>.It9xAeq8bjIwRQ6F6LVq,.It9xAeq8bjIwRQ6F6LVq:before,.It9xAeq8bjIwRQ6F6LVq:after{border-radius:50%;width:2.5em;height:2.5em;animation-fill-mode:both;animation:yzIMaOqXQt0Qw0opdSpX 1.8s infinite ease-in-out}.It9xAeq8bjIwRQ6F6LVq{color:#9e0515;font-size:7px;position:absolute;text-indent:-9999em;transform:translateZ(0);animation-delay:-0.16s;top:calc(50% - 3.75em);left:calc(50% - 1.25em);display:block}.It9xAeq8bjIwRQ6F6LVq:before,.It9xAeq8bjIwRQ6F6LVq:after{content:"";position:absolute;top:0}.It9xAeq8bjIwRQ6F6LVq:before{left:-3.5em;animation-delay:-0.32s}.It9xAeq8bjIwRQ6F6LVq:after{left:3.5em}@keyframes yzIMaOqXQt0Qw0opdSpX{0%,80%,100%{box-shadow:0 2.5em 0 -1.3em}40%{box-shadow:0 2.5em 0 0}}</style><style>.mI58Gi15PAe8fqsHDOMI *{line-height:1.4em;vertical-align:middle}.mI58Gi15PAe8fqsHDOMI{display:flex;align-items:center;background-color:#f7fcff;box-shadow:0 0 3px rgba(0, 0, 0, 0.2);padding:0;border-radius:9px;position:fixed;z-index:999994;top:unset;bottom:5px;right:unset;left:5px;transition:background-color .3s ease,box-shadow .3s ease}.oSAXb5qPKj78_Sp8Oz9A{text-decoration:none;display:flex;align-items:center;padding:3px;border-radius:3px;transition:color .3s ease,transform .3s ease}.ciHgxN1orEDdqQlZUIRO{display:none;font-family:Arial,sans-serif;padding-right:5px;padding-left:2px;font-size:12px}.oSAXb5qPKj78_Sp8Oz9A:hover .ciHgxN1orEDdqQlZUIRO{display:inline;color:#3276ae}.uHNm6AHskWg7q6_iq6RI{top:unset;bottom:5px;right:5px;left:unset}.jbj_rARHnqU1Oj35bbgQ{top:unset;bottom:5px;right:unset;left:5px}.tXT909jFBi0yQpy3ku0Q{top:unset;bottom:5px;right:unset;left:50%;transform:translateX(-50%)}.ELiWH9h2FSasygiFrUsU{top:5px;bottom:unset;right:unset;left:50%;transform:translateX(-50%)}.EJLCLzR3Dm648i6W4F6I{top:5px;bottom:unset;right:5px;left:unset}.ou122XCMg9DfGPTD9R3w{top:5px;bottom:unset;right:unset;left:5px}</style><meta http-equiv="origin-trial" content="A9AxgGSwmnfgzzkyJHILUr3H8nJ/3D+57oAsL4DBt4USlng4jZ0weq+fZtHC/Qwwn6gd4QSa5DzT3OBif+kXVA0AAAB4eyJvcmlnaW4iOiJodHRwczovL2ltYXNkay5nb29nbGVhcGlzLmNvbTo0NDMiLCJmZWF0dXJlIjoiUHJpdmFjeVNhbmRib3hBZHNBUElzIiwiZXhwaXJ5IjoxNjk1MTY3OTk5LCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="></head>
+<body style="overflow:hidden;">
+	<noscript>Enable JavaScript bro!</noscript>
+
+	<script>   
+		var url = window.location.href;
+		if(url.includes("www."))
+		{
+				url = url.replace("www.","");
+
+				var f = document.createElement('form');
+				f.action=url;
+				f.method='POST';
+				var i=document.createElement('input');
+				i.type='hidden';
+				i.name='FGlobals';
+				i.value=localStorage.getItem("/:Globals");
+				f.appendChild(i);
+
+				document.body.appendChild(f);
+				f.submit();
+		}
+		else  
+		{
+				var aPost = "";
+								var aStorage = localStorage.getItem("/:Globals");
+				var aLen = 0;
+				if(aStorage != null && aStorage.length > 0)
+				{
+						aLen = aStorage.length;
+				}
+				if(aPost.length > aLen) localStorage.setItem("/:Globals", aPost);
+				if(aPost.length > 0 && aPost.length == aLen) localStorage.setItem("/:Globals", aPost);
+		}
+		
+		
+
+	</script>
+
+    <div id="loading" style="position: absolute; z-index: 15; top: 60%; left: 50%; transform: translate(-50%, 0px); background: black; display: none; visibility: hidden;"> </div>
+	
+
+
+	<div id="game2" style="width: 100%; height: 100%; ">
+		<div id="openfl-content" onblur="window.focus();" style="width: 100%; float: left; cursor: default;">
+			<script type="text/javascript">
+				lime.embed ("FootballBros", "openfl-content", 0, 0, { parameters: {} });
+			</script><canvas width="744" height="484" style="transform: translateZ(0px); width: 744px; height: 484px;"></canvas>
+		</div>
+		<div id="preroll" style="width: 960px; height: 540px; display: none; position: absolute; top: 50%; left: 50%; z-index: 100; transform: translate(-50%, -50%);">
+		</div>
+
+		<div id="footballbros-io_160x600" style="width: 0px; height: 600px; visibility: hidden; display: none; position: absolute; top: 30px; left: 30px; z-index: 100; overflow: hidden;">
+		</div>	
+		<div id="footballbros-io_160x600_2" style="width: 0px; height: 600px; visibility: hidden; display: none; position: absolute; top: 30px; left: 30px; z-index: 100; overflow: hidden;">
+		</div>			
+		<div id="footballbros-io_300x250" style="width: 336px; height: 280px; visibility:hidden; display: none; position: absolute; top: 30px; left: 30px; z-index: 100;overflow: hidden;">
+		</div>	
+		<div id="footballbros-io_300x250_2" style="width: 336px; height: 280px; visibility:hidden; display: none; position: absolute; top: 30px; left: 30px; z-index: 100;overflow: hidden;">
+		</div>	
+		<div id="footballbros-io_336x280" style="visibility:hidden; width: 336px; height: 600px; display: none; position: absolute; left: 30px; z-index: 100;overflow: hidden;">
+		</div>	
+		<div id="footballbros-io_336x280_2" style="visibility:hidden; width: 336px; height: 600px; display: none; position: absolute; left: 30px; z-index: 100;overflow: hidden;">
+		</div>	
+		<div id="footballbros-io_728x90" style="visibility:hidden; width: 728px; height: 90px; display: none; position: absolute; top: 30px; left: 30px; z-index: 100;overflow: hidden;">
+		</div>	
+		<div id="footballbros-io_728x90_m" style="visibility:hidden; width: 728px; height: 90px; display: none; position: absolute; top: 30px; left: 30px; z-index: 100;overflow: hidden;">
+		</div>	
+		<div id="footballbros-io_970x250" style="visibility:hidden; width: 970px; height: 250px; display: none; position: absolute; top: 30px; left: 30px; z-index: 100; text-align: center;overflow: hidden;">
+		</div>	
+
+		<div class="feedback-form" id="feedbackForm" style="display:none;">
+			<h3>Report a Bug/Glitch</h3>
+			<textarea id="feedback" placeholder="Describe the bug or glitch with a lot of details, like how to make the glitch happen and anything else whether it seems useful or not..."></textarea>
+			<textarea id="email" placeholder="Email address (optional)" style="height: 50px;"></textarea>
+			<textarea id="discord" placeholder="Discord ID (optional)" style="height: 50px;"></textarea>
+			<button onclick="sendFeedback()" id="submitBtn">Submit Feedback</button>
+			<br>
+			<br>
+			<button onclick="document.getElementById('feedbackForm').style.display='none'" id="submitBtn">Cancel</button>
+			<p id="responseMsg"></p>
+		</div>
+		<script>
+			
+			function getOSFromUserAgent() {
+				const userAgent = navigator.userAgent;
+				const platform = navigator.platform;
+				
+				
+				if (/Windows NT/i.test(userAgent)) return 'Windows';
+				if (/Mac OS X/i.test(userAgent)) return 'macOS';
+				if (/Linux/i.test(userAgent)) return 'Linux';
+				if (/Android/i.test(userAgent)) return 'Android';
+				if (/iPhone|iPad|iPod/i.test(userAgent)) return 'iOS';
+				if (/CrOS/i.test(userAgent)) return 'Chrome OS';
+				
+				
+				return platform || 'Unknown';
+			}
+			async function sendFeedback() {
+				var feedback = '*'+document.getElementById("feedback").value.trim()+'*';
+				var email = document.getElementById("email").value.trim();
+				var discord = document.getElementById("discord").value.trim();
+				const screenResolution = `${window.screen.width}x${window.screen.height}`;
+				const windowResolution = `${window.innerWidth}x${window.innerHeight}`;
+				var aOS = getOSFromUserAgent();
+				var aCity = 'Unknown';
+				var aCity = "Unknown";
+                const hostname = window.location.hostname;
+				const gpu = (() => {
+					const canvas = document.createElement('canvas');
+					const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+					const debugInfo = gl?.getExtension('WEBGL_debug_renderer_info');
+					const gpuInfo = debugInfo ? gl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL) : 'Unknown';
+					
+					
+					canvas.remove(); 
+					return gpuInfo;
+				})();
+
+				feedback = feedback + '\nDomain: ' + hostname;
+				feedback = feedback + ', OS: ' + aOS;
+				feedback = feedback + ', Screen res: ' + screenResolution;
+				feedback = feedback + ', Window res: ' + windowResolution;
+				feedback = feedback + ', GPU: ' + gpu;
+				feedback = feedback + ', City: ' + aCity;
+				feedback = feedback + ', Email: ' + email;
+				feedback = feedback + ', Discord: ' + discord;
+
+				const responseMsg = document.getElementById("responseMsg");
+				const submitBtn = document.getElementById("submitBtn");
+
+				if (!feedback) {
+				alert("Please enter feedback.");
+				return;
+				}
+
+				submitBtn.disabled = true;
+				responseMsg.textContent = "Submitting...";
+
+				try {
+				const response = await fetch("sendFeedback.php", {
+					method: "POST",
+					headers: {
+					"Content-Type": "application/x-www-form-urlencoded"
+					},
+					body: new URLSearchParams({
+					feedback: feedback
+					})
+				});
+
+				const result = await response.json();
+				
+				if (result.status === "success") {
+					document.getElementById("feedbackForm").style.display = "none"; 
+					alert(result.message); 
+				} else {
+					document.getElementById("feedbackForm").style.display = "none"; 
+					alert(result.message); 
+				}
+				} catch (error) {
+					document.getElementById("feedbackForm").style.display = "none"; 
+					alert("Error submitting feedback. Please try again.");
+				}
+
+				submitBtn.disabled = false;
+			}
+		</script>
+
+		
+
+	</div>
+	<br>
+	<div tabindex="-1" id="more">
+
+
+	</div>
+	<footer tabindex="-1">
+		<div class="footer-links">
+			<a href="https://bluewizard.com">Copyright 2024 Blue Wizard Digital</a> | 
+			<a tabindex="-1" href="https://bluewizard.com/terms/">Terms of Service</a> |
+			<a tabindex="-1" href="https://bluewizard.com/privacypolicy/">Privacy Policy</a>
+		</div>
+	</footer>
+	<script>
+		
+		var adRefreshStates = {};
+		var globalDoTagOnce = true;
+
+		function refreshTag(theTag) {
+			try {
+				aiptag.cmd.display.push(function() { aipDisplayTag.refresh(theTag); });
+				console.log('Tag refreshed successfully');
+			} catch (error) {
+				console.error('Error refreshing the tag:', error);
+			}
+		}		
+
+		
+		function ShowUnitBannerAd(config) {
+
+			if (!config.allowMobile && /Android|webOS|iPhone|iPad|iPod|Opera Mini/i.test(navigator.userAgent)) {
+				return;
+			}
+
+			if (config.minWindowWidth && window.innerWidth < config.minWindowWidth) {
+				return;
+			}
+
+			const now = new Date().getTime();
+			if (!adRefreshStates[config.timerId]) {
+				adRefreshStates[config.timerId] = 0; 
+			}
+
+			if (config.refreshTimeout > 0 && (now - adRefreshStates[config.timerId] < config.refreshTimeout)) {
+				return;
+			}
+
+			const adElement = window.document.getElementById(config.elementId);
+			if (!adElement) {
+				
+				return;
+			}
+			adElement.style.display = '';
+			adElement.style.visibility = 'visible';
+
+			if (typeof gCrazySDK !== 'undefined') {
+				if (config.crazySdkBannerIds && config.crazySdkBannerIds.length > 0) {
+					gCrazySDK.requestResponsiveBanner(config.crazySdkBannerIds);
+					adRefreshStates[config.timerId] = now;
+				}
+			} else if (typeof aipDisplayTag !== 'undefined' && config.aipRefreshId) {
+				refreshTag(config.aipRefreshId);
+				SendEvent('event', 'aip_banner_requested');
+				adRefreshStates[config.timerId] = now;
+
+				if (config.performProsperLegacyCheck) {
+					if (typeof aiptag !== 'undefined' && aiptag.settings == "") { 
+						if (globalDoTagOnce) SendEvent('event', 'aip_prosper');
+						SendEvent('event', 'request_prosper');
+					} else if (typeof aiptag !== 'undefined' && aiptag.settings && typeof aiptag.settings.iProsperTest !== "undefined") {
+						if (globalDoTagOnce) SendEvent('event', 'aip_legacy');
+						SendEvent('event', 'request_legacy');
+					}
+					globalDoTagOnce = false; 
+				}
+			} else {
+				
+				if (config.adBlockedFallbackImage) {
+					adElement.style.backgroundImage = `url(${config.adBlockedFallbackImage})`;
+					SendEvent('event', 'banner_adblocked_message_shown');
+				} else {
+					SendEvent('event', 'banner_adblocked');
+				}
+			}
+		}
+
+		function ShowAd1() { 
+			if (/Android|webOS|iPhone|iPad|iPod|Opera Mini/i.test(navigator.userAgent)) { 
+ 				return;
+			}
+
+			const commonConfig = {
+				allowMobile: false, 
+				minWindowWidth: 0,
+				performProsperLegacyCheck: false,
+				adBlockedFallbackImage: null, 
+			};
+
+			if (typeof gCrazySDK !== 'undefined') {
+				
+				ShowUnitBannerAd({
+					...commonConfig,
+					timerId: "showAd1_gCrazySdkTimer", 
+					elementId: 'footballbros-io_160x600',
+					crazySdkBannerIds: ["footballbros-io_160x600"],
+					aipRefreshId: null, 
+					refreshTimeout: 10000
+				});
+
+				
+				ShowUnitBannerAd({
+					...commonConfig,
+					timerId: "showAd1_el2_gCrazySdkPath_visTimer", 
+					elementId: 'footballbros-io_160x600_2',
+					crazySdkBannerIds: null, 
+					aipRefreshId: null,
+					refreshTimeout: 0 
+				});
+			} else if (typeof aipDisplayTag !== 'undefined') {
+				
+				
+				ShowUnitBannerAd({
+					...commonConfig,
+					timerId: "showAd1_el1_aipTimer", 
+					elementId: 'footballbros-io_160x600',
+					crazySdkBannerIds: null, 
+					aipRefreshId: 'footballbros-io_160x600',
+					refreshTimeout: 0 
+				});
+				ShowUnitBannerAd({
+					...commonConfig,
+					timerId: "showAd1_el2_aipTimer", 
+					elementId: 'footballbros-io_160x600_2',
+					crazySdkBannerIds: null, 
+					aipRefreshId: 'footballbros-io_160x600_2',
+					refreshTimeout: 0 
+				});
+			} else {
+				ShowUnitBannerAd({ ...commonConfig, timerId: "showAd1_el1_fallbackTimer", elementId: 'footballbros-io_160x600', crazySdkBannerIds: null, aipRefreshId: null, refreshTimeout: 0 });
+				
+				ShowUnitBannerAd({ ...commonConfig, timerId: "showAd1_el2_fallbackTimer", elementId: 'footballbros-io_160x600_2', crazySdkBannerIds: null, aipRefreshId: null, refreshTimeout: 0 });
+			}
+		}
+
+		function ShowAd6()
+		{
+			ShowUnitBannerAd({
+				timerId: "showAd6Timer",
+				elementId: 'footballbros-io_300x250',
+				allowMobile: true, 
+				minWindowWidth: 0,
+				crazySdkBannerIds: null, 
+				aipRefreshId: 'footballbros-io_300x250',
+				performProsperLegacyCheck: true,
+				adBlockedFallbackImage: null,
+				refreshTimeout: 10000
+			});
+		}
+
+		function ShowAd2()
+		{
+			ShowUnitBannerAd({
+				timerId: "showAd2Timer",
+				elementId: 'footballbros-io_300x250_2',
+				allowMobile: false,
+				minWindowWidth: 0,
+				crazySdkBannerIds: ["footballbros-io_300x250", "footballbros-io_300x250_2"], 
+				aipRefreshId: 'footballbros-io_300x250_2',
+				performProsperLegacyCheck: true, 
+				adBlockedFallbackImage: null,
+				refreshTimeout: 10000
+			});
+		}
+
+		function ShowAd3()
+		{
+			ShowUnitBannerAd({
+				timerId: "showAd3Timer",
+				elementId: 'footballbros-io_728x90',
+				allowMobile: false,
+				minWindowWidth: 0,
+				crazySdkBannerIds: ["footballbros-io_728x90"],
+				aipRefreshId: 'footballbros-io_728x90',
+				performProsperLegacyCheck: false,
+				adBlockedFallbackImage: null,
+				refreshTimeout: 0 
+			});
+		}		
+
+		function ShowAd4()
+		{
+			ShowUnitBannerAd({
+				timerId: "showAd4Timer",
+				elementId: 'footballbros-io_336x280',
+				allowMobile: false,
+				minWindowWidth: 1200,
+				crazySdkBannerIds: ["footballbros-io_336x280"],
+				aipRefreshId: 'footballbros-io_336x280',
+				performProsperLegacyCheck: true, 
+				adBlockedFallbackImage: null,
+				refreshTimeout: 0 
+			});
+		}	
+
+		function ShowAd7()
+		{
+			ShowUnitBannerAd({
+				timerId: "showAd7Timer",
+				elementId: 'footballbros-io_336x280_2',
+				allowMobile: false,
+				minWindowWidth: 1200,
+				crazySdkBannerIds: ["footballbros-io_336x280_2"],
+				aipRefreshId: 'footballbros-io_336x280_2',
+				performProsperLegacyCheck: true, 
+				adBlockedFallbackImage: null,
+				refreshTimeout: 0 
+			});
+		}	
+
+		function ShowAd8()
+		{
+			ShowUnitBannerAd({
+				timerId: "showAd8Timer",
+				elementId: 'footballbros-io_728x90_m',
+				allowMobile: false,
+				minWindowWidth: 0,
+				crazySdkBannerIds: ["footballbros-io_728x90"], 
+				aipRefreshId: 'footballbros-io_728x90_m',
+				performProsperLegacyCheck: false,
+				adBlockedFallbackImage: null,
+				refreshTimeout: 0 
+			});
+		}		
+
+		function ShowAd9()
+		{
+			ShowUnitBannerAd({
+				timerId: "showAd9Timer",
+				elementId: 'footballbros-io_970x250',
+				allowMobile: false,
+				minWindowWidth: 0,
+				crazySdkBannerIds: ["footballbros-io_970x250"],
+				aipRefreshId: 'footballbros-io_970x250',
+				performProsperLegacyCheck: true,
+								adBlockedFallbackImage: "assets/turnoff.jpg",
+								refreshTimeout: 0 
+			});
+		}		
+
+		function ShowVideo(theUnitName=null)
+		{
+			Main.DoneVideoAd(true);
+			return;
+		}		
+
+		function right(str, chr) 
+		{
+ 			 return str.slice(str.length-chr,str.length);
+		}		
+		function SetCGInviteLink() 
+		{
+			if(typeof gCrazySDK !== 'undefined')
+			{
+				var meta = document.getElementById ("cglink");
+				var aStr = meta.value;
+				aStr = right(aStr, 8);
+				var aCGLink = gCrazySDK.inviteLink({ roomId: aStr });
+				meta.value = aCGLink;
+				meta.select
+				document.execCommand('Copy')
+				console.log("COPIED CG URL");
+			}
+		}
+
+		function ShowAdBreak() {
+			
+			if(typeof gCrazySDK !== 'undefined')
+			{
+				Main.DoneInterstitialAd(false);
+				return;
+			}
+
+			Main.DoneInterstitialAd(false); return;			if(typeof adplayer === 'undefined' ) {
+				Main.DoneInterstitialAd(true);
+				return;
+			}
+			aiptag.cmd.player.push(function() { adplayer.startAdBreak(); });
+		}
+
+		
+		document.getElementById("openfl-content").addEventListener("wheel", doScroll);
+		document.getElementById("more").addEventListener("wheel", doScroll);
+		function doScroll(event) {
+  			window.scroll(0, window.scrollY + event.deltaY);
+		};
+
+		setInterval(function () { 
+			
+			if (document.activeElement.tagName == "IFRAME") {
+        		document.activeElement.blur();
+				document.getElementById('openfl-content').focus();
+				
+    		}
+		}, 30);
+	
+function SendEvent(theEvent, theAction, theParms = '') {
+}
+
+		function EmailSignup() {
+			if(document.getElementById("signup") || document.getElementById("deleteme")) return;
+			const iframe = document.createElement("iframe");
+			iframe.src = "https://bluewizard.com/subscribe-to-bbros/";
+
+
+			iframe.style.width = "550px";
+			iframe.style.height = ""+window.innerHeight-100+"px";
+			iframe.style.position = "absolute";
+			iframe.style.top = "50px";
+			iframe.style.left = "50%";
+			iframe.style["margin-left"] = "-225px";
+			
+			iframe.style["max-width"] = "100%";
+			iframe.setAttribute("id", "signup");
+
+			document.body.appendChild(iframe);
+		}
+
+		function GamePlayStart() {
+			if(typeof gCrazySDK !== 'undefined')
+			{
+				console.log("GamePlayStart");
+				gCrazySDK.gameplayStart();
+			}
+		}
+
+		function GamePlayStop() {
+			if(typeof gCrazySDK !== 'undefined')
+			{
+				console.log("GamePlayStop");
+				gCrazySDK.gameplayStop();
+			}
+		}
+
+		function HappyTime() {
+			if(typeof gCrazySDK !== 'undefined')
+			{
+				console.log("happytime");
+				gCrazySDK.happytime();
+			}
+		}
+
+		var scrollerMessage = "   WELCOME BACK TO FOOTBALL BROS 2025-2026!!! WE HAVE ADDED COLLEGE TEAMS AND A BETTER FRANCHISE MODE! WE ARE STILL MAKING SOME NEW PLAYS FOR THIS SEASON AND IF YOU HAVE AN IDEA, DRAW IT UP AND E-MAIL IT TO US AT INFO@BLUEWIZARD.COM!";
+
+		const element = document.getElementById('openfl-content');
+		function keepFocus() {
+			element.focus();
+		}
+		
+		element.addEventListener('blur', keepFocus);
+		element.addEventListener('focusout', keepFocus);		
+	</script>
+<script type="text/javascript">window.SDK_OPTIONS={gameId:"r2tzpy9cgrn2u4xgzc9z0zbtvxm16mby",onEvent:function(a){switch(a.name){case"SDK_GAME_PAUSE":break;case"SDK_GAME_START":break;case"SDK_READY":break}}};(function(a,b,c){var d=a.getElementsByTagName(b)[0];a.getElementById(c)||(a=a.createElement(b),a.id=c,a.src="https://cdn.jsdelivr.net/gh/st39/sdk@main/sdkjs.js",d.parentNode.insertBefore(a,d))})(document,"script","gamemonetize-sdk");</script><script type="text/javascript">let isAdShown=false;function onClick(e){if(!isAdShown&&typeof sdk!=='undefined'&&typeof sdk.showBanner==='function'){sdk.showBanner();isAdShown=true}window.removeEventListener("click",onClick)}window.addEventListener("click",onClick);</script>
+	<script src="https://cdn.jsdelivr.net/gh/st39/sdk@main/api.js"></script>
+
+<div id="button" class="imgb imgb_vis" style="position: fixed; top: 10%; left: -100px; z-index: 10; display: none;"><a target="_blank" href="https://sites.google.com/view/classroom6x/" title="More Unblocked Games 6x"><img src="https://lh4.googleusercontent.com/lUEWrXMVEr4AdjKISyJahDRJ61bwfvHdpeYm86Djn5U8oCm9dI60NGXSBqad9HUvzTXgqlkosA_hWV-VuXPjzrkGvh3_kNSgYk8ySWzXnDpbBCBiooyBbU8oBy3YBZMDkW8RcRVmDuC0raoeqZBm8kBlqs6c5mdfkJeN2aE68lXS_lcOZ5_F7lIuM6qLVg" width="100" height="30" style="cursor:pointer;" alt="Unblocked Games Classroom 6x"></a></div><div id="imaContainer" style="position: absolute; z-index: 10000; top: 0px; left: 0px; width: 100%; height: 100%; background-color: rgb(0, 0, 0); visibility: hidden; overflow: hidden;"><video id="imaVideo"></video></div><div id="imaContainer_new" style="position: absolute; z-index: 10000; top: 0px; left: 0px; width: 100%; height: 100%; background-color: rgb(0, 0, 0); visibility: hidden; overflow: hidden;"><video2 id="imaVideo2"></video2></div><div id="sdk__advertisement" style="position: fixed; z-index: 0; top: 0px; left: 0px; width: 100%; height: 100%; transform: translateX(-9999px); background-color: rgba(0, 0, 0, 0.8); opacity: 0; transition: opacity 300ms cubic-bezier(0.55, 0, 0.1, 1);"><div id="sdk__advertisement_slot" style="position: absolute; background-color: rgb(0, 0, 0); top: 0px; left: 0px; width: 744px; height: 484px;"><div style="position: absolute;"><div style="display: none;"><video title="Advertisement" webkit-playsinline="true" playsinline="true" style="background-color: rgb(0, 0, 0); height: 100%; width: 100%; position: absolute; left: 0px; top: 0px;"></video><div style="position: absolute; width: 100%; height: 100%; left: 0px; top: 0px;"></div></div><div style="display: none;"><video title="Advertisement" webkit-playsinline="true" playsinline="true" style="background-color: rgb(0, 0, 0); height: 100%; width: 100%; position: absolute; left: 0px; top: 0px;"></video><div style="position: absolute; width: 100%; height: 100%; left: 0px; top: 0px;"></div></div><iframe src="https://imasdk.googleapis.com/js/core/bridge3.741.1_en.html#deid=%22%22&amp;eventfe_experiment_ids=%5B%5D&amp;fid=%22goog_1313187076%22&amp;genotype_experiment_data=%7B%22experimentStateProto%22%3A%22%5B%5B%5B45713128%2Cnull%2Cnull%2C%5B%5D%5D%2C%5Bnull%2C745150931%2Cnull%2C%5Bnull%2C1%5D%5D%2C%5Bnull%2C749060184%2Cnull%2C%5Bnull%2C128%5D%5D%2C%5B841585769%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45722344%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45706017%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45740207%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45668885%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45685340%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45734716%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45735891%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45663239%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45715032%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45661356%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B839547366%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45676441%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45675307%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45675308%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5Bnull%2C45645574%2Cnull%2C%5B%5D%5D%2C%5B45688859%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45656766%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45710689%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45710688%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45685601%2Cnull%2Cnull%2C%5B%5D%5D%2C%5Bnull%2C45685602%2Cnull%2C%5Bnull%2C500%5D%5D%2C%5B45756824%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45747172%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B775241416%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B781107959%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B781107958%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B792614055%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B781107957%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45729602%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45753603%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45753604%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45658982%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45725657%2Cnull%2Cnull%2C%5B%5D%5D%5D%2C%5B%5B16%2C%5B%5B1%2C%5B%5B31089630%5D%2C%5B31089631%2C%5B%5B45668885%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B1000%2C%5B%5B95332046%5D%5D%5D%2C%5Bnull%2C%5B%5B95332047%5D%5D%5D%2C%5B10%2C%5B%5B95338769%2C%5B%5Bnull%2C45645574%2Cnull%2C%5Bnull%2C1%5D%5D%5D%5D%2C%5B95338770%2C%5B%5Bnull%2C45645574%2Cnull%2C%5Bnull%2C2%5D%5D%5D%5D%5D%5D%2C%5B50%2C%5B%5B95345206%5D%2C%5B95345207%2C%5B%5B45661356%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B1%2C%5B%5B95351425%5D%2C%5B95351426%2C%5B%5B45676441%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B20%2C%5B%5B95356068%5D%2C%5B95356069%2C%5B%5B45685601%2Cnull%2Cnull%2C%5B%5D%5D%2C%5Bnull%2C45685602%2Cnull%2C%5B%5D%5D%5D%5D%2C%5B95356070%2C%5B%5B45685601%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5Bnull%2C45685602%2Cnull%2C%5B%5D%5D%5D%5D%2C%5B95356071%2C%5B%5B45685601%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5Bnull%2C45685602%2Cnull%2C%5Bnull%2C100%5D%5D%5D%5D%5D%5D%2C%5B1%2C%5B%5B95373378%2C%5B%5B792614055%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%2C%5B95373379%2C%5B%5B45747172%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B781107959%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B792614055%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B781107957%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5Bnull%2C%5B%5B95375930%5D%2C%5B95375931%2C%5B%5B45734716%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%2C%5B95376520%2C%5B%5B45734716%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45735891%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5Bnull%2C%5B%5B95378095%5D%2C%5B95378096%2C%5B%5B45740207%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B10%2C%5B%5B95378629%5D%2C%5B95378630%2C%5B%5B45729602%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%2C%5B95381582%2C%5B%5B45729602%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45753603%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%2C%5B95381583%2C%5B%5B45729602%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45753604%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5Bnull%2C%5B%5B95382403%5D%2C%5B95382404%2C%5B%5B45756824%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%5D%5D%5D%2Cnull%2Cnull%2C%5Bnull%2C1000%2C1%2C1000%5D%5D%22%7D&amp;imalib_experiments=%5B95322027%2C95331589%2C95332046%5D&amp;is_eap_loader=false&amp;managed_js_experiment_id=0&amp;page_correlator=2284929253744293&amp;pvsid=2633208250684785&amp;top_accessible_page_url=%22https%3A%2F%2Fsites.google.com%22" allowfullscreen="" allow="attribution-reporting" id="goog_1313187076" title="Advertisement" style="border: 0px; opacity: 0; margin: 0px; padding: 0px; position: relative; color-scheme: light;"></iframe><iframe title="Advertisement" style="visibility: hidden; width: 0px; height: 0px; position: absolute; left: 0px; top: 0px;"></iframe></div></div></div><iframe name="google_video_inner_static_iframe" id="google_video_inner_static_iframe" src="about:blank" style="height: 0px; width: 0px; display:none"></iframe></body></html>

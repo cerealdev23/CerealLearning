@@ -1,0 +1,310 @@
+[
+  {
+    "id": "snake",
+    "title": "Snake",
+    "url": "games/snake/index.html",
+    "icon": "games/snake/icon.png",
+    "category": "Arcade",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "Classic snake game"
+  },
+
+  {
+    "id": "fnaf",
+    "title": "FNAF",
+    "url": "games/fnaf/index.html",
+    "icon": "games/fnaf/icon.png",
+    "thumb": "games/fnaf/thumb.png",
+    "category": "Horror",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "Original FNAF"
+  },
+
+  {
+    "id": "fnaf2",
+    "title": "FNAF 2",
+    "url": "games/fnaf2/index.html",
+    "icon": "games/fnaf2/icon.png",
+    "category": "Horror",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "Second FNAF Game"
+  },
+
+  {
+    "id": "fnaf3",
+    "title": "FNAF 3",
+    "url": "games/fnaf3/index.html",
+    "icon": "games/fnaf3/icon.png",
+    "category": "Horror",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "Third FNAF Game"
+  },
+
+  {
+    "id": "fnaf4",
+    "title": "FNAF 4",
+    "url": "games/fnaf4/index.html",
+    "icon": "games/fnaf4/icon.png",
+    "category": "Horror",
+    "featured": false,
+    "description": "Shi scares me"
+  },
+
+  {
+    "id": "fnaf5",
+    "title": "FNAF SL",
+    "url": "games/fnaf5/index.html",
+    "icon": "games/fnaf5/icon.png",
+    "category": "Horror",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "Micheal Afon"
+  },
+
+  {
+    "id": "BasketRandom",
+    "title": "Basket Random",
+    "url": "games/BasketRandom/index.html",
+    "icon": "games/BasketRandom/icon.png",
+    "category": "Sports",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "They Playin BasketBall"
+  },
+
+  {
+    "id": "basketstar",
+    "title": "Basketball Stars",
+    "url": "games/basketstar/index.html",
+    "icon": "games/basketstar/icon.png",
+    "category": "Sports",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "LeGoat"
+  },
+
+  {
+    "id": "basebro",
+    "title": "Baseball Bros",
+    "url": "games/basebro/index.html",
+    "icon": "games/basebro/icon.png",
+    "category": "Sports",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "Go astro"
+  },
+
+  {
+    "id": "escape",
+    "title": "Escape Road",
+    "url": "games/escape/index.html",
+    "icon": "games/escape/icon.png",
+    "category": "Arcade",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "Brake Ankles"
+  },
+
+  {
+    "id": "fnae",
+    "title": "Five Nights At Epstein's",
+    "url": "games/fnae/index.html",
+    "icon": "games/fnae/icon.png",
+    "category": "Horror",
+    "added": "2026-02-13",
+    "featured": true,
+    "description": "Son im cryin"
+  },
+
+  {
+    "id": "retro",
+    "title": "Retro Bowl",
+    "url": "games/retro/index.html",
+    "icon": "games/retro/icon.png",
+    "category": "Sports",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "Football"
+  },
+
+  {
+    "id": "bitlife",
+    "title": "Bitlife",
+    "url": "games/bitlife/index.html",
+    "icon": "games/bitlife/icon.png",
+    "category": "Simulaton",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "start as a sperm"
+  },
+
+  {
+    "id": "cookie",
+    "title": "Cookie Clicker",
+    "url": "games/cookie/index.html",
+    "icon": "games/cookie/icon.png",
+    "category": "Simulaton",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "Spam Click"
+  },
+
+  {
+    "id": "fooballb",
+    "title": "Football Bros",
+    "url": "games/fooballb/index.html",
+    "icon": "games/fooballb/icon.png",
+    "category": "Sports",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "Straps"
+  },
+
+  {
+    "id": "jelly",
+    "title": "Jelly Drift",
+    "url": "games/jelly/index.html",
+    "icon": "games/jelly/icon.png",
+    "category": "Simulaton",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "Drift son"
+  },
+
+  {
+    "id": "mario64",
+    "title": "Super Mario 64",
+    "url": "games/mario64/index.html",
+    "icon": "games/mario64/icon.png",
+    "category": "Nintendo",
+    "added": "2026-02-13",
+    "featured": false,
+    "description": "64"
+  },
+
+  {
+    "id": "geo",
+    "title": "Geometry Dash",
+    "url": "games/geo/index.html",
+    "icon": "games/geo/icon.png",
+    "category": "Arcade",
+    "added": "2026-02-16",
+    "featured": false,
+    "description": "Dont rage"
+  },
+
+  {
+    "id": "paper",
+    "title": "Paper IO",
+    "url": "games/paper/index.html",
+    "icon": "games/paper/icon.jpg",
+    "category": "Arcade",
+    "added": "2026-02-16",
+    "featured": false,
+    "description": "Paper Game 1"
+  },
+
+  {
+    "id": "newmario",
+    "title": "New Super Mario Bros",
+    "url": "games/newmario/index.html",
+    "icon": "games/newmario/icon.jpg",
+    "thumb": "games/newmario/thumb.jpg",
+    "category": "Nintendo",
+    "added": "2026-02-16",
+    "featured": false,
+    "description": "Mario but Better"
+  },
+
+  {
+    "id": "ocarina",
+    "title": "LOZ Ocarina Of Time",
+    "url": "games/ocarina/index.html",
+    "icon": "games/ocarina/icon.jpg",
+    "category": "Nintendo",
+    "added": "2026-02-16",
+    "featured": false,
+    "description": "Zelda 64"
+  },
+
+  {
+    "id": "granny",
+    "title": "Granny",
+    "url": "games/granny/index.html",
+    "icon": "games/granny/icon.png",
+    "category": "Horror",
+    "added": "2026-02-16",
+    "featured": false,
+    "description": "She lowk chopped"
+  },
+
+  {
+    "id": "terraria",
+    "title": "Terraria",
+    "url": "games/terraria/index.html",
+    "icon": "games/terraria/icon.jpg",
+    "category": "Simulaton",
+    "added": "2026-02-16",
+    "featured": false,
+    "description": "They copy minecraft"
+  },
+
+  {
+    "id": "basketbro",
+    "title": "Basketball Bros",
+    "url": "games/basketbro/index.html",
+    "icon": "games/basketbro/icon.png",
+    "category": "Sports",
+    "added": "2026-02-16",
+    "featured": false,
+    "description": "Another Bros Game"
+  },
+
+  {
+    "id": "crossy",
+    "title": "Crossy Road",
+    "url": "games/crossy/index.html",
+    "icon": "games/crossy/icon.jpeg",
+    "category": "Arcade",
+    "added": "2026-02-16",
+    "featured": false,
+    "description": "Why da chicken cross da road"
+  },
+
+  {
+    "id": "ragdoll",
+    "title": "Ragdoll Archers",
+    "url": "games/ragdoll/index.html",
+    "icon": "games/ragdoll/icon.png",
+    "category": "Arcade",
+    "added": "2026-02-16",
+    "featured": false,
+    "description": "200 Full Box"
+  },
+
+  {
+    "id": "times",
+    "title": "Times Shooter 3",
+    "url": "games/times/index.html",
+    "icon": "games/times/icon.png",
+    "category": "Shooter",
+    "added": "2026-02-16",
+    "featured": false,
+    "description": "Double Pump"
+  },
+
+  {
+    "id": "fnafworld",
+    "title": "FNAF World",
+    "url": "games/fnafworld/index.html",
+    "icon": "games/fnafworld/icon.jpg",
+    "category": "Horror",
+    "added": "2026-02-17",
+    "featured": false,
+    "description": "Chica tho"
+  }
+]

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Game Player</title>
+
+<style>
+body {
+  margin:0;
+  background:#000;
+  font-family:system-ui;
+}
+
+#player {
+  position:fixed;
+  inset:0;
+}
+
+iframe {
+  width:100vw;
+  height:100vh;
+  border:none;
+}
+
+#toolbar {
+  position:fixed;
+  top:10px;
+  right:10px;
+  z-index:9999;
+  display:flex;
+  gap:8px;
+}
+
+button {
+  padding:10px 14px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.fullscreen {
+  background:#4CAF50;
+  color:white;
+}
+
+.back {
+  background:#333;
+  color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div id="toolbar">
+  <button class="back" onclick="history.back()">← Back</button>
+  <button class="fullscreen" id="fsBtn">Fullscreen</button>
+</div>
+
+<div id="player">
+  <iframe id="frame" allow="fullscreen" allowfullscreen></iframe>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+const url = params.get("url");
+
+const frame = document.getElementById("frame");
+const fsBtn = document.getElementById("fsBtn");
+
+if (url) {
+  frame.src = decodeURIComponent(url);
+} else {
+  document.body.innerHTML = "<h2 style='color:white;padding:20px'>No game specified</h2>";
+}
+
+// Fullscreen logic
+fsBtn.onclick = async () => {
+  try {
+    if (document.fullscreenElement) {
+      await document.exitFullscreen();
+    } else {
+      await frame.requestFullscreen();
+    }
+  } catch {
+    alert("Fullscreen not supported for this game.");
+  }
+};
+</script>
+
+</body>
+</html>

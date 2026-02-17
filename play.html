@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cereal — Play</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bgNoise"></div>
+  <div class="container">
+    <header class="hero">
+      <div class="brand">
+        <div class="logo">🥣</div>
+        <div>
+          <h1 style="font-size:28px; -webkit-text-fill-color: unset; background:none;">Cereal</h1>
+          <p class="sub" id="playDesc">Loading…</p>
+        </div>
+      </div>
+
+      <div class="searchWrap">
+    <button class="secondary" type="button" onclick="location.href='index.html'">← Library</button>
+  <button id="fsBtn" class="secondary" type="button">Fullscreen</button>
+  </div>
+    </header>
+
+    <section class="card">
+      <h2 id="playTitle" style="margin:0 0 10px;">Loading…</h2>
+
+      <div class="playerWrap">
+        <iframe id="gameFrame" class="playerFrame" allow="fullscreen" allowfullscreen></iframe>
+
+        <div id="loadingOverlay" class="overlay">
+          <div class="overlayCard">
+            <div class="overlayRow">
+              <div class="spinner"></div>
+              <div>
+                <h3 class="overlayTitle" style="margin:0;">Loading game…</h3>
+                <p class="overlaySub" style="margin:6px 0 0;">Hang tight.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <small class="help" style="margin-top:10px;">
+        If the game takes long to load, it may have big assets. Give it a moment.
+      </small>
+    </section>
+  </div>
+
+  <script>
+    // Hide loading overlay when iframe finishes loading
+    window.addEventListener("DOMContentLoaded", () => {
+      const frame = document.getElementById("gameFrame");
+      const overlay = document.getElementById("loadingOverlay");
+      if (frame && overlay) {
+        frame.addEventListener("load", () => overlay.classList.add("hidden"), { once: true });
+        setTimeout(() => overlay.classList.add("hidden"), 8000); // safety timeout
+      }
+    });
+  </script>
+
+  <script src="app.js"></script>
+</body>
+</html>
